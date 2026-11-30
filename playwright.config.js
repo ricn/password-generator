@@ -1,0 +1,18 @@
+import { defineConfig } from "@playwright/test";
+
+const baseURL = "http://127.0.0.1:4173";
+export default defineConfig({
+  testDir: "./tests",
+  fullyParallel: true,
+  workers: 4,
+  use: { baseURL, browserName: "chromium" },
+  projects: [
+    { name: "browser", testMatch: "**/*.spec.js" },
+    { name: "benchmark", testMatch: "**/*.bench.js" },
+  ],
+  webServer: {
+    command: "python3 -m http.server 4173 --bind 127.0.0.1 --directory web",
+    url: baseURL,
+    stderr: "ignore",
+  },
+});

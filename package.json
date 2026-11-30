@@ -1,0 +1,16 @@
+{
+  "name": "rust-password-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "python3 -m http.server 8080 --bind 127.0.0.1 --directory web",
+    "test": "cargo test --locked && npm run build && playwright test --project=browser",
+    "test:browser": "npm run build && playwright test --project=browser",
+    "bench": "npm run build && playwright test --project=benchmark"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}

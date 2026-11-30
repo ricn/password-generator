@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f26908">
+  <title>Password generator</title>
+  <style>
+    @font-face {
+      font-family: "DM Sans";
+      src: url("./fonts/dm-sans-latin-variable.woff2") format("woff2");
+      font-style: normal; font-weight: 100 1000; font-display: swap;
+    }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; background: #fffefd; }
+    body { margin: 0; padding: clamp(20px, 5vw, 60px) clamp(12px, 4vw, 40px); }
+    main { max-width: 720px; margin-inline: auto; }
+  </style>
+  <script type="module" src="./password-generator/index.js"></script>
+</head>
+<body>
+  <main><password-generator></password-generator><noscript>Enable JavaScript to generate passwords.</noscript></main>
+</body>
+</html>

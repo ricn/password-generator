@@ -1,0 +1,6 @@
+/target/
+/node_modules/
+/web/password-generator/wasm/
+/test-results/
+/playwright-report/
+.DS_Store
